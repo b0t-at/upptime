@@ -59,16 +59,16 @@
     "url": "https://call.b0t.at",
     "icon": "https://icons.duckduckgo.com/ip3/call.b0t.at.ico",
     "slug": "matrix-element-call",
-    "status": "down",
+    "status": "up",
     "uptime": "98.89%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.58%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "97.98%",
     "time": 591,
-    "timeDay": 434,
-    "timeWeek": 490,
-    "timeMonth": 551,
+    "timeDay": 509,
+    "timeWeek": 501,
+    "timeMonth": 552,
     "timeYear": 577,
     "dailyMinutesDown": {
       "2026-04-07": 614,
@@ -79,7 +79,7 @@
       "2026-04-02": 1440,
       "2026-04-01": 1440,
       "2026-03-31": 1376,
-      "2026-12-23": 1
+      "2026-12-23": 6
     }
   },
   {
@@ -434,7 +434,7 @@
       "2026-01-21": 40,
       "2026-05-03": 58,
       "2026-10-18": 1,
-      "2026-12-23": 972,
+      "2026-12-23": 978,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
